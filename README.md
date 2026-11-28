@@ -4,6 +4,8 @@ A small Windows soundboard that plays sound clips into your microphone, so peopl
 
 It is a single native exe written in C++ with no third-party libraries.
 
+![The MicBoard window with a list of sounds and their hotkeys](docs/screenshot.png)
+
 ## How it works
 
 MicBoard does not install a driver. It uses a virtual audio cable that is already on your PC:
